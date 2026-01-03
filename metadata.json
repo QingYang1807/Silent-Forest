@@ -1,0 +1,7 @@
+{
+  "name": "Silent Forest - Quiet Classroom Monitor",
+  "description": "A gamified classroom management tool where 61 trees grow based on the silence level of the room. High noise levels cause trees to wither, requiring 20 seconds of silence to recover.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
